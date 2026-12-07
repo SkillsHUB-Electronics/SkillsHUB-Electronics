@@ -88,10 +88,10 @@ struct Engineer khoirul = {
 
 <!-- Replace REPO-NAME with your repository names -->
 <p align="center">
-  <a href="https://github.com/SkillsHUB-Electronics/gapura">
+  <a href="https://github.com/khoirulabdulloh/gapura">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=SkillsHUB-Electronics&repo=gapura&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00d4ff" alt="gapura" />
   </a>
-  <a href="https://github.com/SkillsHUB-Electronics/EVE-companion">
+  <a href="https://github.com/khoirulabdulloh/EVE-companion">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=SkillsHUB-Electronics&repo=EVE-companion&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00d4ff" alt="EVE-companion" />
   </a>
 </p>
